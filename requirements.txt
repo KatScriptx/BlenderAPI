@@ -1,0 +1,2 @@
+# Nothing to install. server.py uses only the Python standard library, because the
+# official "mcp" and "fastmcp" packages need compiled code that a-Shell cannot install.
